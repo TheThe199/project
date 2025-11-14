@@ -1,0 +1,5 @@
+name = input("Enter your name: ")
+surname = input ("Enter your surname: ")
+age = input("Enter your age: ")
+print(f"hello,{name}{surname}!you are{age}years old!")
+print("Have a beautiful day!")
